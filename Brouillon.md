@@ -7,8 +7,11 @@ Dans le cadre de projet de fin d'études
 2. LABELING
 
 `df = pd.DataFrame(labels_dict)
+
 df.to_csv('labels.csv',index=False)
+
 df.head()`
+
 2.1 UNDERSTAND & COLLECT REQUIRED DATA
 2.2 LABEL IMAGES
 2.3 PARSING INFORMATION FROM XML
