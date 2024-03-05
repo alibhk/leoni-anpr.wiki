@@ -6,7 +6,7 @@ Dans le cadre de projet de fin d'études
 
 2. LABELING
 
-`df = pd.DataFrame(labels_dict)
+`df = pd.DataFrame(labels_dict)\n
 df.to_csv('labels.csv',index=False)
 df.head()`
 
